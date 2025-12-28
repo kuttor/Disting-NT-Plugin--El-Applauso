@@ -392,34 +392,36 @@ The custom UI provides real-time feedback:
 
 ## Changelog
 
-### v2.3.2 (December 2024)
+### v2.3.2 (December 2025)
 - 🔧 **TR-909 Level Fix** — Properly matched to other models (output × 0.5, reduced internal gains)
 - 🫰 **Finger Snap Redesign** — Research-based model from Georgia Tech 2021 study
   - Impact shock (7ms, 2000-2800Hz) + chamber resonance (15-45ms)
   - Snap Style controls hand tightness and resonance amount
 
-### v2.3.1 (December 2024)
+### v2.3.1 (December 2025)
 - 🔊 **Audio Input Routing** — Input L/R for external audio through venue processing
 
-### v2.3.0 (December 2024)
+### v2.3.0 (December 2025)
 - 🎹 **TR-808 Corrections** — 1000Hz bandpass, 10ms tap spacing, proper reverb path
 - 🎹 **TR-909 Corrections** — 1140Hz bandpass, 11ms/4-tap, 31-bit LFSR noise
 - 🏛️ **Physical Venue Modeling** — 5 researched acoustic spaces
   - Studio (dead), Garage (flutter), Bar (warm), Basement (modal), Arena (massive)
 - ✨ **FDN Reverb Enhancements** — Tank modulation, flutter echo, modal resonators, air absorption
 
-### v2.2.x (December 2024)
+### v2.2.x (December 2025)
 - 👥 **CrowdEngine** — 8 simultaneous clappers with spatial clustering
 - 📍 **Distance Modeling** — HF rolloff and amplitude scaling per clapper
 - 🎲 **Bad Claps** — 40% chance at max humanize for realistic crowds
 - 👏 **Applause Mode** — Continuous self-generating crowd (20-50ms density spawning)
 
-### v1.0.0 (December 2024)
+### v1.0.0 (December 2025)
 - 🎉 Initial public release
 - Three synthesis models: Helmholtz, TR-808, TR-909
 - Up to 8 independent clappers with per-clapper variation
+- Applause mode for continuous crowd simulation
 - Built-in Schroeder reverb
-
+- Comprehensive variation system (velocity, mute, pitch, decay, intensity, humanize)
+- Real-time UI with output metering and activity visualization
 ---
 
 ## Credits
